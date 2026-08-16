@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+frontend/node_modules/
+
+# Production builds
+dist/
+build/
+frontend/dist/
+
+# Python / Backend
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+backend/__pycache__/
+env/
+venv/
+.venv/
+ENV/
+
+# IDE / System
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
+# Environment
+.env
+.env.local
